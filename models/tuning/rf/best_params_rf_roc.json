@@ -1,0 +1,30 @@
+{
+  "n_estimators": 250,
+  "max_depth": 20,
+  "max_features": "log2",
+  "min_samples_split": 15,
+  "min_samples_leaf": 2,
+  "class_weight": "balanced",
+  "model": "RandomForest",
+  "objective_metric": "mean_fold_auc_roc_rs500_rs1000",
+  "feature_sets": [
+    "BASE_KM_RS500",
+    "BASE_KM_RS1000"
+  ],
+  "n_trials": 100,
+  "cv_folds": 5,
+  "cv_seed": 7,
+  "training_seed": 7,
+  "sampler": "TPESampler",
+  "sampler_seed": 7,
+  "tuning_partition": "global_training_only",
+  "split_seed": 7,
+  "split_path": "data/split_70_15_15_seed7.json",
+  "intensity_cutoff": 2.0,
+  "study_name": "tuning_rf_auc_roc",
+  "best_trial": 52,
+  "best_value": 0.7105227508076497,
+  "n_completed_trials": 100,
+  "mean_auc_500m": 0.7162735856277013,
+  "mean_auc_1km": 0.704771915987598
+}

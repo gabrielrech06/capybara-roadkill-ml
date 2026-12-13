@@ -1,0 +1,28 @@
+# numeric data, training, and model persistence
+numpy==2.5.4
+pandas==3.0.6
+scipy==1.18.1
+scikit-learn==1.9.1
+imbalanced-learn==0.14.2
+optuna==5.0.0
+xgboost==3.4.1
+tensorflow==2.20.0
+keras==3.15.1
+joblib==1.6.0
+tqdm==4.70.1
+
+# explanation and figures
+shap==0.54.1
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# descriptive notebook and pandas styled tables
+ipython==9.17.1
+ipykernel==7.4.0
+jinja2==3.1.6
+
+# road geometry and Landsat extraction
+earthengine-api==1.7.48
+python-dotenv==1.2.4
+shapely==2.2.0
+pyproj==3.8.0

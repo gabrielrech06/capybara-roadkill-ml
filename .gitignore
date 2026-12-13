@@ -1,0 +1,33 @@
+# python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# editors and OS
+.vscode/
+.idea/
+.devcontainer/
+.DS_Store
+*:Zone.Identifier
+
+# restricted inputs and generated outputs
+/data/
+/reports/
+/models/
+*.pkl
+*.joblib
+*.keras
+*.h5
+*.ubj
+*.npz
+*.log
+
+# local credentials
+.env
+.env.*
+credentials*.json
+service-account*.json
